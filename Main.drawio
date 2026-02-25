@@ -1,26 +1,9 @@
 <mxfile host="65bd71144e" pages="2">
     <diagram name="Page-1" id="D6dOdwD42zo4wGLTQ6Qi">
-        <mxGraphModel dx="2646" dy="1731" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="1684" dy="1102" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
-                <mxCell id="2" value="Nguyên" parent="0" visible="0"/>
-                <mxCell id="3" value="Phúc Nguyên" style="swimlane;whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="2">
-                    <mxGeometry x="-520" y="10" width="1086.96" height="1000" as="geometry"/>
-                </mxCell>
-                <mxCell id="4" value="Usecase tổng quát" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="3">
-                    <mxGeometry x="40" y="70" width="200" height="200" as="geometry">
-                        <mxRectangle x="40" y="70" width="140" height="30" as="alternateBounds"/>
-                    </mxGeometry>
-                </mxCell>
-                <mxCell id="6" value="Chính" parent="0"/>
-            </root>
-        </mxGraphModel>
-    </diagram>
-    <diagram id="vP2_JTxfgzxOfRvKf93Z" name="Page-2">
-        <mxGraphModel dx="1701" dy="906" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
-            <root>
-                <mxCell id="0"/>
-                <mxCell id="1" parent="0"/>
+                <mxCell id="6" parent="0"/>
             </root>
         </mxGraphModel>
     </diagram>
